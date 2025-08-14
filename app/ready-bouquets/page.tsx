@@ -3,9 +3,8 @@ import React from 'react'
 const page = () => {
   return (
     <div>
-      READY-BOUQUETS page
+      readymade bouquet page
     </div>
   )
 }
-
 export default page

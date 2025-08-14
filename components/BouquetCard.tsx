@@ -29,15 +29,16 @@ const BouquetCard: FC<BouquetCardProps> = ({ title, price, image, onClick }) => 
       <div className="p-4 flex flex-col justify-between h-36">
         <h3 className="text-lg font-semibold text-gray-800 line-clamp-2">{title}</h3>
         <div className="flex items-center justify-between mt-3">
-          <span className="text-pink-600 font-bold text-lg">₹{price}</span>
+          <span className="text-slate-600 font-bold text-lg">₹{price}</span>
           <button
-            className="bg-pink-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-pink-600 transition-colors"
+            className="bg-slate-700 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-400 transition-colors"
             onClick={(e) => {
               // e.stopPropagation(); 
               if (onClick) onClick();
             }}
+           
           >
-            Add
+            {title}
           </button>
         </div>
       </div>
